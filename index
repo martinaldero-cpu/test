@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dating App Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+    .login-container h2 {
+      margin-bottom: 20px;
+    }
+    input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      background-color: #4CAF50;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .social-button {
+      background-color: #4267B2; /* Facebook blue */
+    }
+    .google-button {
+      background-color: #DB4437; /* Google red */
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <!-- Email login -->
+    <input type="email" placeholder="Email" id="email">
+    <input type="password" placeholder="Password" id="password">
+    <button onclick="emailLogin()">Login with Email</button>
+
+    <!-- Social login -->
+    <button class="social-button" onclick="alert('Facebook login placeholder')">Login with Facebook</button>
+    <button class="google-button" onclick="alert('Google login placeholder')">Login with Google</button>
+  </div>
+
+  <script>
+    function emailLogin() {
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      if(email && password) {
+        alert(`Email login placeholder:\nEmail: ${email}`);
+      } else {
+        alert('Please enter email and password');
+      }
+    }
+  </script>
+</body>
+</html>
